@@ -1,89 +1,129 @@
 <div align="center">
 
-# Gabriel Andrade
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2563eb,100:7c3aed&height=220&section=header&text=Gabriel%20Andrade&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%7C%20AI%20Engineer&descSize=20&descAlignY=57&animation=fadeIn" alt="Gabriel Andrade, Software Engineer and AI Engineer" />
 
-**Software Engineer · AI Engineer**
+<a href="https://github.com/andrade111">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=5B8DEF&center=true&vCenter=true&width=700&height=60&lines=Software+Engineer;AI+Engineer;Building+Intelligent+Systems;From+Dataset+to+Production+UI;Python+%7C+Java+%7C+TypeScript" alt="Software Engineer, AI Engineer, Building Intelligent Systems" />
+</a>
 
-Levo modelos de IA do dataset à interface: treino, API e aplicação web.
+<br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/[PREENCHER])
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:andradedevg@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/andrade111)
+<a href="https://www.linkedin.com/in/andradegabrieldev-fullstack"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:andradedevg@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://komarev.com/ghpvc/?username=andrade111&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
----
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" />
 
-## Sobre
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" alt="" /> About Me
 
-Desenvolvo aplicações full-stack com Machine Learning e Deep Learning, principalmente em **Python** e **TypeScript**, e back-ends em **Java com Spring Boot**.
+<img align="right" width="380" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=15&duration=1400&pause=600&color=9ECE6A&background=1A1B27&multiline=true&width=400&height=170&lines=+%24+python+train.py;+%5Bok%5D+dataset+cleaned;+%5Bok%5D+model+evaluated;+%24+uvicorn+app.main%3Aapp;+%5Bok%5D+GET+%2Fhealth+200;+%5Bok%5D+ready+for+inference" alt="Animated terminal: training a model and serving it through an API" />
 
-- **Foco atual:** NLP, visão computacional e APIs de inferência
-- **Reconhecimento:** 2º lugar no Hackathon+ Mineração
+I'm a **Software Engineer & AI Engineer** who takes models past the notebook: from raw data to training, from training to an inference API, and from the API to an interface people can use.
 
-## O que eu faço
+- 🧠 **AI:** NLP, text classification and computer vision with PyTorch and scikit-learn
+- ⚙️ **Back-end:** REST APIs with FastAPI and Spring Boot
+- 🖥️ **Front-end:** typed interfaces with React and TypeScript
+- 🏆 **2nd place** at Hackathon+ Mineração
 
-| Área | Na prática |
-|---|---|
-| **Machine Learning e NLP** | Limpeza de texto, TF-IDF, classificação supervisionada e avaliação de modelos com Scikit-learn |
-| **Visão computacional** | CNNs em PyTorch, do treino à inferência individual e em lote, em CPU ou GPU |
-| **APIs e back-end** | Serviços REST com FastAPI ou Spring Boot, contratos validados e documentação OpenAPI |
-| **Front-end** | Interfaces em React e TypeScript que mostram a predição e a confiança do modelo |
+```python
+class GabrielAndrade:
+    roles = ["Software Engineer", "AI Engineer"]
+    languages = ["Python", "Java", "TypeScript"]
+    focus = ["NLP", "Computer Vision", "Inference APIs"]
 
-## Stack
+    def ship(self, data):
+        return data.clean().train().evaluate().serve().to_ui()
+```
 
-**IA e dados**
+<br clear="right" />
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" />
 
-**Back-end**
+## 🚀 Tech Stack
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+<div align="center">
 
-**Front-end**
+### AI & Data Science
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<img src="https://skillicons.dev/icons?i=py,pytorch,sklearn" alt="Python, PyTorch, scikit-learn" />
 
-**Dados e ferramentas**
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+### Back-end
 
-## Como eu construo
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,fastapi" alt="Java, Spring, Hibernate, Maven, FastAPI" />
 
-`Dados` → `Pré-processamento` → `Treino e avaliação` → `API de inferência` → `Interface web`
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-4B8B00?style=for-the-badge&logo=openapiinitiative&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-1B6AC6?style=for-the-badge&logo=openjdk&logoColor=white)
 
-- **Camadas separadas:** dados, modelo, API e interface evoluem de forma independente.
-- **Modelo como serviço:** carregado na inicialização da API, com health check para monitorar o estado.
-- **Contratos explícitos:** Pydantic na API e tipos TypeScript no cliente.
-- **Predição com contexto:** a resposta traz a classe prevista e as probabilidades.
+### Front-end
 
-## LLMs e agentes
+<img src="https://skillicons.dev/icons?i=ts,react,vite,html,css" alt="TypeScript, React, Vite, HTML, CSS" />
 
-- **Modelos e provedores:** [PREENCHER]
-- **Frameworks e protocolos:** [PREENCHER]
-- **Como uso no desenvolvimento:** [PREENCHER]
+### Databases, DevOps & Tools
 
-## Contato
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,git,github,postman" alt="PostgreSQL, MySQL, MongoDB, Docker, Git, GitHub, Postman" />
 
-Aberto a conversas sobre IA aplicada, visão computacional e arquitetura de software.
+![H2](https://img.shields.io/badge/H2_Database-1021FF?style=for-the-badge)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
-**E-mail:** [andradedevg@gmail.com](mailto:andradedevg@gmail.com) · **LinkedIn:** [PREENCHER]
+</div>
+
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" />
+
+## 🧩 How I Engineer AI Systems
+
+```mermaid
+flowchart LR
+    A[Raw data] --> B[Cleaning] --> C[Training] --> D[Evaluation] --> E[Inference API] --> F[Typed UI]
+```
+
+| Principle | In practice |
+|:---|:---|
+| **Separated layers** | Data, model, API and interface live in independent modules |
+| **Model as a service** | Loaded at API startup, with a health check that reports its state |
+| **Explicit contracts** | Pydantic schemas on the server, TypeScript types on the client |
+| **Transparent predictions** | Responses carry class probabilities, not just a label |
+| **Layered back-ends** | Resource, service and repository layers with centralized error handling |
+
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" />
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=andrade111&show_icons=true&hide_rank=true&hide=stars,issues&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=andrade111&layout=compact&langs_count=6&hide=jupyter%20notebook,powershell,batchfile&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=andrade111&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+### 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andrade111/andrade111/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/andrade111/andrade111/output/github-snake.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/andrade111/andrade111/output/github-snake.svg" alt="Snake eating my GitHub contributions" />
+</picture>
+
+</div>
+
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" />
+
+<div align="center">
+
+### 🤝 Let's build something intelligent
+
+Open to conversations about applied AI, computer vision and software architecture.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:2563eb,100:1a1b27&height=120&section=footer" alt="" />
+
+</div>
