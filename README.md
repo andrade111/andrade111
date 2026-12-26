@@ -9,7 +9,7 @@
 <br />
 
 <a href="https://www.linkedin.com/in/andradegabrieldev-fullstack"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="[andradedevg@gmail.com](https://mail.google.com/mail/u/1/#inbox?compose=CllgCHrdkpnTFhGDCspqLBsNgHKpTbrGFQSDDDJcqbhkmLdMlgBpPPTXZpWTvPTXlxnMWnqXtnq)"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=andradedevg@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=andrade111&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
